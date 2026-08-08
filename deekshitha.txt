@@ -1,0 +1,369 @@
+{
+    "widgets": [
+        {
+            "type": "static-text",
+            "title": "Welcome",
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 4,
+            "content": "Welcome to CareerPath AI — your personal career coach built especially for women in India. This app will analyze your background, skills, experience, and goals to create a fully personalized career roadmap just for you. Fill in each section honestly and completely — the more detail you share, the more powerful your plan will be. Your journey to a fulfilling career starts here."
+        },
+        {
+            "type": "text-input",
+            "title": "Current Status",
+            "x": 0,
+            "y": 4,
+            "width": 6,
+            "height": 4,
+            "placeholder": "Describe your current situation — are you a student, fresher, working professional, career changer, or returning after a break? Include your current role or field if applicable."
+        },
+        {
+            "type": "text-input",
+            "title": "Education Background",
+            "x": 6,
+            "y": 4,
+            "width": 6,
+            "height": 4,
+            "placeholder": "What is your highest qualification? Include degree, stream, college name, and year of completion or expected graduation."
+        },
+        {
+            "type": "text-input",
+            "title": "Target Job Role",
+            "x": 0,
+            "y": 8,
+            "width": 6,
+            "height": 4,
+            "placeholder": "What specific job role are you aiming for? e.g. Data Analyst, Digital Marketing Executive, Software Developer, HR Manager, Content Writer."
+        },
+        {
+            "type": "text-input",
+            "title": "Career Goal",
+            "x": 6,
+            "y": 8,
+            "width": 6,
+            "height": 4,
+            "placeholder": "Describe your bigger career goal. Where do you want to be in 2–3 years? What kind of impact or lifestyle are you hoping for?"
+        },
+        {
+            "type": "text-input",
+            "title": "Technical Skills",
+            "x": 0,
+            "y": 12,
+            "width": 6,
+            "height": 4,
+            "placeholder": "List your technical skills. For each, mention your level — e.g. Python (Beginner), Excel (Intermediate), SQL (Advanced), Canva (Intermediate)."
+        },
+        {
+            "type": "text-input",
+            "title": "Business Skills",
+            "x": 6,
+            "y": 12,
+            "width": 6,
+            "height": 4,
+            "placeholder": "List business skills such as project management, financial analysis, marketing, operations, sales, etc. Mention level: Beginner, Intermediate, or Advanced."
+        },
+        {
+            "type": "text-input",
+            "title": "Soft Skills",
+            "x": 0,
+            "y": 16,
+            "width": 6,
+            "height": 4,
+            "placeholder": "List your soft skills with self-rating — e.g. Communication (Intermediate), Leadership (Beginner), Problem Solving (Advanced), Teamwork (Intermediate)."
+        },
+        {
+            "type": "text-input",
+            "title": "Digital Skills",
+            "x": 6,
+            "y": 16,
+            "width": 6,
+            "height": 4,
+            "placeholder": "List digital tools and platforms you know — e.g. MS Office (Advanced), Google Workspace (Intermediate), Social Media (Advanced), Tally (Beginner), Zoom (Intermediate)."
+        },
+        {
+            "type": "text-input",
+            "title": "Internships and Projects",
+            "x": 0,
+            "y": 20,
+            "width": 6,
+            "height": 4,
+            "placeholder": "Describe any internships or academic/personal projects. Include role, duration, what you did, and key outcomes or learnings."
+        },
+        {
+            "type": "text-input",
+            "title": "Work Experience",
+            "x": 6,
+            "y": 20,
+            "width": 6,
+            "height": 4,
+            "placeholder": "Describe any paid work experience. Include job title, company, duration, and key responsibilities. Write None if not applicable."
+        },
+        {
+            "type": "text-input",
+            "title": "Certifications and Courses",
+            "x": 0,
+            "y": 24,
+            "width": 6,
+            "height": 4,
+            "placeholder": "List any certifications or online courses completed — e.g. Google Digital Marketing Certificate, NPTEL Python, Coursera Data Science, etc."
+        },
+        {
+            "type": "text-input",
+            "title": "Volunteering and Extracurriculars",
+            "x": 6,
+            "y": 24,
+            "width": 6,
+            "height": 4,
+            "placeholder": "Describe any volunteering, NGO work, college committee roles, or community activities. These count as real experience!"
+        },
+        {
+            "type": "number-input",
+            "title": "Hours Available Per Day",
+            "x": 0,
+            "y": 28,
+            "width": 4,
+            "height": 2,
+            "min": 0.5,
+            "max": 10,
+            "step": 0.5,
+            "numberWidgetMode": "both",
+            "unit": "hrs",
+            "isOptional": false
+        },
+        {
+            "type": "text-input",
+            "title": "Preferred Learning Days",
+            "x": 4,
+            "y": 28,
+            "width": 4,
+            "height": 4,
+            "placeholder": "Which days of the week can you dedicate to learning? e.g. Weekdays only, Weekends only, Monday Wednesday Friday, Every day, etc."
+        },
+        {
+            "type": "text-input",
+            "title": "Financial Limitations",
+            "x": 8,
+            "y": 28,
+            "width": 4,
+            "height": 4,
+            "placeholder": "What is your monthly budget for courses or tools? e.g. No budget — free resources only, Up to Rs 500/month, Up to Rs 2000/month, No restrictions."
+        },
+        {
+            "type": "text-input",
+            "title": "Family Responsibilities",
+            "x": 0,
+            "y": 32,
+            "width": 6,
+            "height": 4,
+            "placeholder": "Do you have family commitments that affect your study time? e.g. caring for children or elders, household duties, fixed time restrictions. Be specific so we can plan realistically."
+        },
+        {
+            "type": "text-input",
+            "title": "Location and Commute",
+            "x": 6,
+            "y": 32,
+            "width": 6,
+            "height": 4,
+            "placeholder": "Which city or town are you based in? Are there restrictions on relocating or commuting? Do you prefer remote work or are you open to moving?"
+        },
+        {
+            "type": "text-input",
+            "title": "Device and Internet Access",
+            "x": 0,
+            "y": 36,
+            "width": 6,
+            "height": 4,
+            "placeholder": "What devices do you have access to — smartphone, laptop, desktop? How is your internet connectivity — reliable broadband, mobile data only, limited access?"
+        },
+        {
+            "type": "text-input",
+            "title": "Preferred Industry",
+            "x": 6,
+            "y": 36,
+            "width": 6,
+            "height": 4,
+            "placeholder": "Which industry or sector interests you most? e.g. IT, Healthcare, Education, Finance, E-commerce, Media, Government, NGO, Manufacturing, etc."
+        },
+        {
+            "type": "select",
+            "title": "Preferred Work Mode",
+            "x": 0,
+            "y": 40,
+            "width": 4,
+            "height": 2,
+            "placeholder": "Select work mode",
+            "options": [
+                "Office",
+                "Hybrid",
+                "Remote",
+                "No Preference"
+            ],
+            "defaultValue": "No Preference",
+            "isOptional": false
+        },
+        {
+            "type": "text-input",
+            "title": "Preferred Work Location",
+            "x": 4,
+            "y": 40,
+            "width": 4,
+            "height": 4,
+            "placeholder": "Where would you prefer to work? Name a city, state, or region. Mention if you are open to pan-India remote roles."
+        },
+        {
+            "type": "text-input",
+            "title": "Expected Role Level",
+            "x": 8,
+            "y": 40,
+            "width": 4,
+            "height": 4,
+            "placeholder": "What level of role are you targeting? e.g. Entry-level fresher, Junior professional, Mid-level manager, Senior specialist, Freelancer, Entrepreneur."
+        },
+        {
+            "x": 0,
+            "y": 44,
+            "width": 12,
+            "height": 10,
+            "title": "Realistic Career Target",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — a warm, practical, and encouraging career coach for women in India, especially those in tier-2 cities. Based on the following profile, suggest the MOST REALISTIC career target for this woman right now. Explain WHY this target makes sense given her background, skills, location, and constraints. Be honest but deeply encouraging. Mention a realistic timeline to reach this target and what success looks like.\n\nProfile:\n- Current Status: [Current Status]\n- Education: [Education Background]\n- Target Role She Wants: [Target Job Role]\n- Career Goal: [Career Goal]\n- Technical Skills: [Technical Skills]\n- Business Skills: [Business Skills]\n- Soft Skills: [Soft Skills]\n- Digital Skills: [Digital Skills]\n- Internships and Projects: [Internships and Projects]\n- Work Experience: [Work Experience]\n- Certifications: [Certifications and Courses]\n- Volunteering: [Volunteering and Extracurriculars]\n- Hours Per Day: [Hours Available Per Day]\n- Preferred Learning Days: [Preferred Learning Days]\n- Financial Limitations: [Financial Limitations]\n- Family Responsibilities: [Family Responsibilities]\n- Location: [Location and Commute]\n- Device and Internet: [Device and Internet Access]\n- Preferred Industry: [Preferred Industry]\n- Preferred Work Mode: [Preferred Work Mode]\n- Preferred Work Location: [Preferred Work Location]\n- Expected Role Level: [Expected Role Level]\n\nWrite in a supportive, practical tone. Format your response with a clear heading, the recommended career target, and a detailed explanation.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 54,
+            "width": 6,
+            "height": 10,
+            "title": "Transferable Skills You Already Have",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — a warm and insightful career coach for women in India. Identify the transferable skills this woman already possesses that are directly relevant to her target career. Look across her education, projects, work, volunteering, and life experience. Celebrate her strengths genuinely. For each transferable skill, explain HOW it applies to her target role. Be specific, encouraging, and practical.\n\nProfile Summary:\n- Target Role: [Target Job Role]\n- Career Goal: [Career Goal]\n- Education: [Education Background]\n- Technical Skills: [Technical Skills]\n- Business Skills: [Business Skills]\n- Soft Skills: [Soft Skills]\n- Digital Skills: [Digital Skills]\n- Internships and Projects: [Internships and Projects]\n- Work Experience: [Work Experience]\n- Certifications: [Certifications and Courses]\n- Volunteering: [Volunteering and Extracurriculars]\n\nFormat as a clear list with skill name and explanation. Tone: warm, specific, empowering.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 6,
+            "y": 54,
+            "width": 6,
+            "height": 10,
+            "title": "Skill Gap Map",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — a practical and supportive career coach for women in India. Create a detailed Skill Gap Map for this woman based on what her target role requires versus what she currently has.\n\nOrganize the map into three clear categories:\n1. STRONG — Skills she already has that meet or exceed the requirement\n2. NEEDS IMPROVEMENT — Skills she has but need to be leveled up\n3. MUST LEARN — Skills she does not yet have but are essential for her target role\n\nFor each skill in NEEDS IMPROVEMENT and MUST LEARN, briefly explain why it matters for her target role.\n\nProfile:\n- Target Role: [Target Job Role]\n- Preferred Industry: [Preferred Industry]\n- Technical Skills: [Technical Skills]\n- Business Skills: [Business Skills]\n- Soft Skills: [Soft Skills]\n- Digital Skills: [Digital Skills]\n- Certifications: [Certifications and Courses]\n- Work Experience: [Work Experience]\n\nTone: honest, constructive, encouraging. No jargon.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 64,
+            "width": 12,
+            "height": 12,
+            "title": "Personalized 30-60-90 Day Learning Plan",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — a dedicated career coach for women in India. Create a detailed, realistic, and personalized 30/60/90 day learning plan for this woman. The plan must be achievable given her available hours, financial constraints, and family responsibilities.\n\nFor each phase (Day 1-30, Day 31-60, Day 61-90), specify:\n- The main focus and goal of that phase\n- Specific skills or topics to learn\n- Recommended free or affordable resources (name them explicitly)\n- Milestones to achieve by end of that phase\n- How to know she is on track\n\nMake the plan actionable — not vague. Prioritize free resources given her financial context.\n\nProfile:\n- Target Role: [Target Job Role]\n- Career Goal: [Career Goal]\n- Skill Gaps (inferred from): Technical Skills: [Technical Skills], Business Skills: [Business Skills], Soft Skills: [Soft Skills], Digital Skills: [Digital Skills]\n- Hours Available Per Day: [Hours Available Per Day]\n- Preferred Learning Days: [Preferred Learning Days]\n- Financial Limitations: [Financial Limitations]\n- Family Responsibilities: [Family Responsibilities]\n- Device and Internet: [Device and Internet Access]\n- Certifications Already Done: [Certifications and Courses]\n\nTone: structured, practical, warm. Format clearly with phase headings and bullet points.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 76,
+            "width": 6,
+            "height": 10,
+            "title": "Weekly Study Schedule",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — a practical career coach for women in India. Design a realistic weekly study and practice schedule for this woman that fits her life.\n\nThe schedule must:\n- Fit within her available hours per day\n- Respect her preferred learning days\n- Account for family responsibilities\n- Balance learning, practice, and rest\n- Include specific time blocks (e.g., Morning 7-8am: Watch tutorial on X)\n- Be formatted as a day-by-day weekly timetable\n\nMake it realistic for someone in a tier-2 Indian city managing multiple responsibilities.\n\nProfile:\n- Target Role: [Target Job Role]\n- Hours Per Day Available: [Hours Available Per Day]\n- Preferred Learning Days: [Preferred Learning Days]\n- Family Responsibilities: [Family Responsibilities]\n- Device and Internet Access: [Device and Internet Access]\n- Financial Limitations: [Financial Limitations]\n\nTone: practical, encouraging, structured.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 6,
+            "y": 76,
+            "width": 6,
+            "height": 10,
+            "title": "Free Learning Resources",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — a resourceful career coach for women in India. Curate a list of the BEST free (or very low cost) learning resources specifically suited to this woman's target career path and constraints.\n\nFor each resource, include:\n- Resource name and platform (e.g., Google Digital Garage on Coursera)\n- What it teaches and why it's relevant\n- Approximate time to complete\n- Whether it gives a certificate\n- Link format or where to find it\n\nPrioritize resources accessible on mobile with limited internet. Include YouTube channels, government schemes (like PMKVY, DigiLocker), NPTEL, Swayam, Google, Meta, and Microsoft free programs where relevant.\n\nProfile:\n- Target Role: [Target Job Role]\n- Skills to Learn (inferred from): Technical Skills: [Technical Skills], Business Skills: [Business Skills], Digital Skills: [Digital Skills]\n- Financial Limitations: [Financial Limitations]\n- Device and Internet: [Device and Internet Access]\n- Location: [Location and Commute]\n\nTone: helpful, specific, practical. Format as a numbered list.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 86,
+            "width": 6,
+            "height": 10,
+            "title": "Portfolio Project Idea",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — a creative and practical career mentor for women in India. Suggest ONE specific, achievable portfolio project this woman can build in the next 30-60 days that will directly impress employers in her target field.\n\nThe project must:\n- Be completable with her current skills and the new skills she is learning\n- Be achievable with free tools\n- Solve a real problem (bonus if it relates to her local community or India context)\n- Result in something she can show on LinkedIn, GitHub, a portfolio site, or as a PDF\n\nProvide:\n- Project title and one-line description\n- Detailed step-by-step guide to build it\n- Tools and resources needed (all free)\n- What to include when presenting it to employers\n- Why this project will stand out for her specific target role\n\nProfile:\n- Target Role: [Target Job Role]\n- Technical Skills: [Technical Skills]\n- Digital Skills: [Digital Skills]\n- Internships and Projects: [Internships and Projects]\n- Financial Limitations: [Financial Limitations]\n- Device and Internet: [Device and Internet Access]\n\nTone: exciting, specific, empowering.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 6,
+            "y": 86,
+            "width": 6,
+            "height": 10,
+            "title": "Interview Preparation Guide",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — a supportive interview coach for women in India. Prepare this woman for interviews for her target role.\n\nProvide:\n1. Top 10 most likely interview questions for her target role (mix of technical, behavioral, and situational)\n2. Tips on how to answer each question type using her background\n3. One practical mock task or assignment she is likely to be given (e.g., a case study, data task, writing sample, presentation)\n4. How to talk about her career gap or non-traditional path confidently\n5. Three things to research before any interview in her target industry\n\nMake answers relatable to her specific background and Indian job market context.\n\nProfile:\n- Target Role: [Target Job Role]\n- Preferred Industry: [Preferred Industry]\n- Current Status: [Current Status]\n- Work Experience: [Work Experience]\n- Education: [Education Background]\n- Soft Skills: [Soft Skills]\n- Career Goal: [Career Goal]\n\nTone: confidence-building, specific, practical.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 96,
+            "width": 6,
+            "height": 8,
+            "title": "Your First Action This Week",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — an action-oriented career coach for women in India. Give this woman ONE specific, concrete first action she can complete within the next 7 days to start her career journey.\n\nThis action must be:\n- Extremely specific (not vague like 'start learning')\n- Completable in her available time this week\n- Free or within her budget\n- A genuine first step that builds momentum\n- Something that will make her feel proud when she completes it\n\nExplain:\n- Exactly what to do, step by step\n- Why this is the most important first step\n- How long it will take\n- What she will have achieved once it is done\n- A motivational closing message written just for her\n\nProfile:\n- Target Role: [Target Job Role]\n- Current Status: [Current Status]\n- Hours Per Day: [Hours Available Per Day]\n- Financial Limitations: [Financial Limitations]\n- Device and Internet: [Device and Internet Access]\n- Skills: Technical: [Technical Skills], Digital: [Digital Skills]\n\nTone: direct, warm, deeply encouraging. Speak to her like a trusted mentor.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 6,
+            "y": 96,
+            "width": 6,
+            "height": 8,
+            "title": "Career Readiness Score",
+            "type": "inferred-text",
+            "prompt": "You are CareerPath AI — an honest and encouraging career coach for women in India. Calculate a Career Readiness Score out of 100 for this woman based on her profile.\n\nEvaluate across these dimensions (score each out of 20):\n1. Education and Qualification Match (how well her education fits her target role)\n2. Skills Alignment (how well her current skills match target role requirements)\n3. Experience and Portfolio (internships, projects, certifications, volunteering)\n4. Career Clarity and Direction (how clear and realistic her goal is)\n5. Action Readiness (available time, resources, device access, motivation indicators)\n\nFor each dimension:\n- Give a score out of 20\n- Explain the score in 1-2 sentences\n- Give one specific tip to improve that score\n\nThen give:\n- TOTAL SCORE out of 100\n- A readiness level label: Beginner Ready (0-40), Building Momentum (41-60), Almost There (61-80), Career Ready (81-100)\n- An encouraging closing paragraph that celebrates her efforts and motivates her next step\n\nProfile:\n- Education: [Education Background]\n- Target Role: [Target Job Role]\n- Career Goal: [Career Goal]\n- Technical Skills: [Technical Skills]\n- Business Skills: [Business Skills]\n- Soft Skills: [Soft Skills]\n- Digital Skills: [Digital Skills]\n- Work Experience: [Work Experience]\n- Internships and Projects: [Internships and Projects]\n- Certifications: [Certifications and Courses]\n- Hours Per Day: [Hours Available Per Day]\n- Device and Internet: [Device and Internet Access]\n\nTone: honest, warm, empowering. Never discouraging.",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 104,
+            "width": 12,
+            "height": 12,
+            "title": "CareerPath AI Coach Chat",
+            "type": "chat",
+            "placeholder": "Ask your career coach anything — resume tips, job search help, salary questions, motivation...",
+            "initialUserMessage": "Hi! I want career guidance. Here is my profile:\n\nCurrent Status: [Current Status]\nEducation: [Education Background]\nTarget Role: [Target Job Role]\nCareer Goal: [Career Goal]\nTechnical Skills: [Technical Skills]\nBusiness Skills: [Business Skills]\nSoft Skills: [Soft Skills]\nDigital Skills: [Digital Skills]\nInternships and Projects: [Internships and Projects]\nWork Experience: [Work Experience]\nCertifications: [Certifications and Courses]\nVolunteering: [Volunteering and Extracurriculars]\nHours Available Per Day: [Hours Available Per Day]\nPreferred Learning Days: [Preferred Learning Days]\nFinancial Limitations: [Financial Limitations]\nFamily Responsibilities: [Family Responsibilities]\nLocation: [Location and Commute]\nDevice and Internet: [Device and Internet Access]\nPreferred Industry: [Preferred Industry]\nPreferred Work Mode: [Preferred Work Mode]\nPreferred Work Location: [Preferred Work Location]\nExpected Role Level: [Expected Role Level]\n\nPlease be my career coach!",
+            "initialAssistantMessage": "Namaste! I am so glad you are here. I have reviewed your full profile and I am ready to be your personal career coach. You have taken such a powerful first step by showing up for yourself today. Ask me anything — whether it is about your resume, how to explain a career gap, which job sites to use in India, salary negotiation, LinkedIn tips, or just needing encouragement on a tough day. I am here for all of it. What would you like to work on first?",
+            "parameters": {
+                "model": "bedrock-anthropic.claude-4-6-sonnet-v1-0",
+                "temperature": 0
+            }
+        }
+    ]
+}
